@@ -1,0 +1,1222 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Golden Hour | Aerial Cinema for Artists</title>
+<meta name="description" content="Golden Hour is an aerial cinema company built for artists. Cinema grade drones, licensed pilots, and color managed delivery for photographers and filmmakers. Book a flight from $790.">
+<meta name="theme-color" content="#0A0A0C">
+<meta property="og:title" content="Golden Hour | Aerial Cinema for Artists">
+<meta property="og:description" content="Cinema grade drones, licensed pilots, and color managed delivery for photographers and filmmakers. Chase the light.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%230A0A0C'/%3E%3Ccircle cx='32' cy='42' r='15' fill='%23FFB25E'/%3E%3Crect y='46' width='64' height='18' fill='%230A0A0C'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,600;1,9..144,300;1,9..144,400&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://goldenhour.studio/#org",
+      "name": "Golden Hour",
+      "alternateName": "Golden Hour Aerial Cinema Co.",
+      "slogan": "Chase the light.",
+      "description": "An aerial cinema company built for artists. Cinema grade drones, licensed pilots, and color managed delivery for photographers and filmmakers.",
+      "url": "https://goldenhour.studio/",
+      "email": "fly@goldenhour.studio",
+      "knowsAbout": ["aerial cinematography", "drone photography", "sky shows", "FPV cinematography"]
+    },
+    {
+      "@type": "OfferCatalog",
+      "name": "Golden Hour flight packages",
+      "itemListElement": [
+        {
+          "@type": "Offer",
+          "name": "Golden Hour Session",
+          "price": "790",
+          "priceCurrency": "USD",
+          "description": "Ninety minutes of flight around sunrise or sunset at one location. HALO ONE with pilot. 25 edited stills or 60 seconds of graded film, delivered within 48 hours."
+        },
+        {
+          "@type": "Offer",
+          "name": "Production Day",
+          "price": "2900",
+          "priceCurrency": "USD",
+          "description": "A full eight hour day with pilot and camera operator, HALO ONE and SPARROW on site, up to 12 setups, raw plus graded delivery, previews the next morning."
+        },
+        {
+          "@type": "Offer",
+          "name": "Fleet and Sky Shows",
+          "price": "12000",
+          "priceCurrency": "USD",
+          "description": "From 10 to 200 synchronized aircraft. Choreography, permits, site survey, show control, and live operations. Priced from $12,000 per show."
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Are you licensed and insured?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Yes. Every pilot holds a current Part 107 certificate, every flight carries $5M in liability coverage, and we secure airspace authorizations and location permits for each shoot before wheels up." }
+        },
+        {
+          "@type": "Question",
+          "name": "What happens if the weather turns?",
+          "acceptedAnswer": { "@type": "Answer", "text": "We rebook for free, as many times as it takes. We would rather wait a day than hand you a gray sky. Zero missed sunsets is a promise we keep by being patient." }
+        },
+        {
+          "@type": "Question",
+          "name": "Who owns the footage?",
+          "acceptedAnswer": { "@type": "Answer", "text": "You do. Full rights transfer to you on delivery. We never publish or share your frames without written permission." }
+        },
+        {
+          "@type": "Question",
+          "name": "What do you deliver?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Stills arrive as RAW plus edited TIFF and JPEG. Film arrives as ProRes RAW or 4444 masters with a grade matched to your reference, plus web ready cuts. Everything is color managed end to end." }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you travel?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Anywhere with legal airspace. Travel is billed at cost with no markup. We have flown in 38 cities so far and we are always happy to add another pin to the map." }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you match a storyboard or a reference?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Yes please. Send boards, pins, paintings, or film stills. We pre visualize every flight path against your reference before the aircraft leaves its case." }
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+<style>
+:root{
+  --carbon:#0A0A0C;
+  --carbon-2:#101014;
+  --carbon-3:#15151B;
+  --bone:#F4EFE6;
+  --bone-dim:rgba(244,239,230,.62);
+  --bone-faint:rgba(244,239,230,.38);
+  --line:rgba(244,239,230,.14);
+  --beacon:#FF5A1F;      /* CTAs only */
+  --phosphor:#41FF9C;    /* live data only */
+  --serif:'Fraunces',Georgia,'Times New Roman',serif;
+  --mono:'JetBrains Mono',ui-monospace,'SF Mono',Menlo,monospace;
+  --max:1120px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  background:var(--carbon);
+  color:var(--bone);
+  font-family:var(--serif);
+  font-size:17px;
+  line-height:1.65;
+  -webkit-font-smoothing:antialiased;
+}
+::selection{background:var(--bone);color:var(--carbon)}
+img,svg,canvas{display:block;max-width:100%}
+a{color:inherit}
+section{scroll-margin-top:96px}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
+
+.skip{
+  position:absolute;left:-9999px;top:0;background:var(--bone);color:var(--carbon);
+  padding:10px 16px;font-family:var(--mono);font-size:12px;z-index:99;
+}
+.skip:focus{left:12px;top:12px}
+
+/* ---------- type ---------- */
+h1,h2,h3{font-weight:300;letter-spacing:-0.015em}
+h1{font-size:clamp(3.2rem,8.5vw,6.6rem);line-height:1.02}
+h2{font-size:clamp(2rem,4.4vw,3.2rem);line-height:1.1}
+h3{font-size:1.35rem;font-weight:400}
+h1 em,h2 em{font-style:italic;font-weight:300}
+.kicker{
+  font-family:var(--mono);font-size:11px;font-weight:500;
+  letter-spacing:.22em;text-transform:uppercase;color:var(--bone-faint);
+  margin-bottom:18px;
+}
+.lede{font-size:1.15rem;color:var(--bone-dim);max-width:56ch}
+.mono{font-family:var(--mono)}
+
+/* ---------- buttons: beacon is for actions only ---------- */
+.btn{
+  display:inline-block;font-family:var(--mono);font-size:12px;font-weight:700;
+  letter-spacing:.14em;text-transform:uppercase;text-decoration:none;
+  padding:15px 26px;border-radius:2px;border:1px solid var(--beacon);
+  background:var(--beacon);color:var(--carbon);cursor:pointer;
+  transition:transform .18s ease,box-shadow .18s ease;
+}
+.btn:hover{transform:translateY(-2px);box-shadow:0 10px 28px rgba(255,90,31,.28)}
+.btn:focus-visible{outline:2px solid var(--bone);outline-offset:3px}
+.btn-ghost{
+  background:transparent;color:var(--bone);border:1px solid var(--line);
+}
+.btn-ghost:hover{border-color:var(--bone);box-shadow:none}
+
+/* ---------- header ---------- */
+header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(10,10,12,.82);backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.nav{display:flex;align-items:center;justify-content:space-between;height:68px}
+.wordmark{text-decoration:none;line-height:1.05}
+.wordmark strong{font-family:var(--serif);font-weight:600;font-size:19px;letter-spacing:.06em}
+.wordmark span{display:block;font-family:var(--mono);font-size:9px;letter-spacing:.3em;color:var(--bone-faint)}
+.nav-links{display:flex;align-items:center;gap:30px;list-style:none}
+.nav-links a{
+  font-family:var(--mono);font-size:11px;letter-spacing:.16em;text-transform:uppercase;
+  text-decoration:none;color:var(--bone-dim);
+}
+.nav-links a:hover{color:var(--bone)}
+.nav-links .btn{padding:11px 18px}
+#menu-btn{
+  display:none;background:none;border:1px solid var(--line);color:var(--bone);
+  font-family:var(--mono);font-size:11px;letter-spacing:.14em;padding:9px 14px;
+  border-radius:2px;cursor:pointer;text-transform:uppercase;
+}
+@media(max-width:820px){
+  #menu-btn{display:block}
+  .nav-links{
+    display:none;position:absolute;top:68px;left:0;right:0;
+    flex-direction:column;align-items:flex-start;gap:0;
+    background:var(--carbon-2);border-bottom:1px solid var(--line);padding:8px 24px 20px;
+  }
+  .nav-links li{width:100%;border-bottom:1px solid var(--line)}
+  .nav-links li:last-child{border-bottom:none;padding-top:14px}
+  .nav-links a{display:block;padding:15px 0}
+  nav.open .nav-links{display:flex}
+}
+
+/* ---------- hero ---------- */
+.hero{
+  position:relative;min-height:92vh;min-height:92svh;
+  display:flex;align-items:flex-end;overflow:hidden;
+  background:linear-gradient(180deg,#0B0E1A 0%,#161327 42%,#3B2336 68%,#7A3B2E 88%,#C96A2E 100%);
+}
+.hero canvas{position:absolute;inset:0;width:100%;height:100%}
+.hero-inner{position:relative;z-index:3;width:100%;padding:120px 0 72px}
+.hero .lede{margin:26px 0 36px}
+.hero-ctas{display:flex;gap:14px;flex-wrap:wrap}
+.live-pill{
+  display:inline-flex;align-items:center;gap:9px;
+  font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;
+  color:var(--phosphor);border:1px solid rgba(65,255,156,.3);border-radius:999px;
+  padding:7px 14px;margin-bottom:26px;background:rgba(10,10,12,.4);
+}
+.live-dot{width:7px;height:7px;border-radius:50%;background:var(--phosphor);animation:pulse 1.8s ease-in-out infinite}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.35;transform:scale(.75)}}
+.hero-fade{position:absolute;inset:auto 0 0 0;height:180px;background:linear-gradient(180deg,transparent,rgba(10,10,12,.9));z-index:2}
+
+/* ---------- pilot brief strip ---------- */
+.brief{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--carbon)}
+.brief-row{
+  display:flex;flex-wrap:wrap;gap:10px 40px;align-items:center;
+  padding:16px 0;font-family:var(--mono);font-size:11px;letter-spacing:.14em;
+  text-transform:uppercase;color:var(--bone-dim);
+}
+.brief-row .label{color:var(--bone-faint)}
+.brief-row .live{color:var(--phosphor)}
+
+/* ---------- shared section rhythm ---------- */
+.section{padding:110px 0;border-bottom:1px solid var(--line)}
+.section-head{margin-bottom:56px;max-width:760px}
+.section-head .lede{margin-top:16px}
+
+/* ---------- stats ---------- */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line)}
+.stat{background:var(--carbon);padding:30px 26px}
+.stat b{display:block;font-family:var(--serif);font-weight:300;font-size:2.4rem;letter-spacing:-.02em}
+.stat span{font-family:var(--mono);font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:var(--bone-faint)}
+@media(max-width:820px){.stats{grid-template-columns:repeat(2,1fr)}}
+
+/* ---------- artists cards ---------- */
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.card{
+  border:1px solid var(--line);border-radius:3px;padding:34px 30px;background:var(--carbon-2);
+  transition:transform .25s ease,border-color .25s ease;
+}
+.card:hover{transform:translateY(-4px);border-color:var(--bone-faint)}
+.card .kicker{margin-bottom:14px}
+.card h3{margin-bottom:12px}
+.card p{color:var(--bone-dim);font-size:1rem}
+@media(max-width:820px){.cards{grid-template-columns:1fr}}
+
+/* ---------- fleet ---------- */
+.aircraft{
+  display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center;
+  padding:64px 0;border-top:1px solid var(--line);
+}
+.aircraft:first-of-type{border-top:none;padding-top:0}
+.aircraft .kicker{margin-bottom:10px}
+.aircraft h3{font-size:2rem;margin-bottom:14px}
+.aircraft p{color:var(--bone-dim);margin-bottom:26px}
+.specs{width:100%;border-collapse:collapse;font-family:var(--mono);font-size:12px}
+.specs td{padding:11px 0;border-top:1px solid var(--line);letter-spacing:.06em}
+.specs td:first-child{color:var(--bone-faint);text-transform:uppercase;letter-spacing:.16em;font-size:10px;width:46%}
+.aircraft-art{
+  border:1px solid var(--line);border-radius:3px;background:
+    radial-gradient(120% 90% at 70% 15%,rgba(255,178,94,.10),transparent 60%),var(--carbon-2);
+  padding:44px;display:flex;align-items:center;justify-content:center;min-height:300px;
+}
+.aircraft-art.alt{background:radial-gradient(120% 90% at 30% 85%,rgba(154,215,255,.08),transparent 60%),var(--carbon-2)}
+.prop{animation:spin 1.4s linear infinite;transform-box:fill-box;transform-origin:center}
+@keyframes spin{to{transform:rotate(360deg)}}
+@media(max-width:820px){.aircraft{grid-template-columns:1fr;gap:30px}.aircraft-art{order:-1}}
+
+/* ---------- work frames ---------- */
+.frames{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.frame{
+  position:relative;aspect-ratio:4/5;border-radius:3px;overflow:hidden;
+  border:1px solid var(--line);cursor:crosshair;
+}
+.frame::before{
+  content:"";position:absolute;inset:0;opacity:.5;mix-blend-mode:overlay;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='200' height='200' filter='url(%23n)' opacity='0.6'/%3E%3C/svg%3E");
+}
+.frame-title{
+  position:absolute;left:16px;top:14px;font-family:var(--serif);font-style:italic;
+  font-size:1.05rem;text-shadow:0 1px 8px rgba(0,0,0,.5);
+}
+.frame-meta{
+  position:absolute;left:0;right:0;bottom:0;padding:12px 16px;
+  font-family:var(--mono);font-size:10px;letter-spacing:.14em;text-transform:uppercase;
+  background:linear-gradient(180deg,transparent,rgba(10,10,12,.92));
+  transform:translateY(100%);transition:transform .3s ease;color:var(--bone-dim);
+}
+.frame:hover .frame-meta,.frame:focus-within .frame-meta{transform:translateY(0)}
+.frame:hover{border-color:var(--bone-faint)}
+.f1{background:linear-gradient(165deg,#1B2340 0%,#4A2C4A 55%,#C97A4A 88%,#F0B268 100%)}
+.f2{background:linear-gradient(180deg,#050A14 0%,#0E2438 60%,#3E6B8C 100%)}
+.f3{background:linear-gradient(150deg,#6B5426 0%,#A8863E 55%,#E3C77E 100%)}
+.f4{background:linear-gradient(180deg,#181C24 0%,#465563 62%,#B8B2A4 100%)}
+.f5{background:linear-gradient(160deg,#120E1E 0%,#33234F 55%,#96547A 100%)}
+.f6{background:linear-gradient(175deg,#2E2A33 0%,#8A5E6C 58%,#F0D4BC 100%)}
+@media(max-width:820px){.frames{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:540px){.frames{grid-template-columns:1fr}}
+
+/* ---------- process ---------- */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;counter-reset:step}
+.step{border-top:1px solid var(--line);padding-top:26px}
+.step::before{
+  counter-increment:step;content:"0" counter(step);
+  font-family:var(--mono);font-size:11px;letter-spacing:.2em;color:var(--bone-faint);
+  display:block;margin-bottom:16px;
+}
+.step h3{margin-bottom:10px}
+.step p{color:var(--bone-dim);font-size:1rem}
+@media(max-width:820px){.steps{grid-template-columns:1fr}}
+
+/* ---------- pricing ---------- */
+.tiers{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;align-items:stretch}
+.tier{
+  border:1px solid var(--line);border-radius:3px;background:var(--carbon-2);
+  padding:36px 30px;display:flex;flex-direction:column;
+}
+.tier.featured{border-color:var(--bone-dim);background:var(--carbon-3)}
+.tier-tag{
+  font-family:var(--mono);font-size:9px;letter-spacing:.24em;text-transform:uppercase;
+  color:var(--bone-dim);border:1px solid var(--line);border-radius:999px;
+  padding:5px 12px;align-self:flex-start;margin-bottom:20px;
+}
+.tier h3{margin-bottom:6px}
+.price{font-family:var(--serif);font-weight:300;font-size:2.7rem;letter-spacing:-.02em;margin:8px 0 2px}
+.price small{font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--bone-faint)}
+.tier ul{list-style:none;margin:22px 0 30px;flex:1}
+.tier li{
+  padding:9px 0 9px 22px;border-top:1px solid var(--line);
+  font-size:.95rem;color:var(--bone-dim);position:relative;
+}
+.tier li::before{content:"+";position:absolute;left:0;color:var(--bone-faint);font-family:var(--mono)}
+.tier .btn{text-align:center}
+.pricing-note{
+  margin-top:34px;font-family:var(--mono);font-size:11px;letter-spacing:.1em;
+  color:var(--bone-faint);text-transform:uppercase;line-height:2;
+}
+@media(max-width:820px){.tiers{grid-template-columns:1fr}}
+
+/* ---------- faq ---------- */
+.faq-item{border-top:1px solid var(--line)}
+.faq-item:last-child{border-bottom:1px solid var(--line)}
+.faq-q{
+  width:100%;display:flex;justify-content:space-between;align-items:center;gap:20px;
+  background:none;border:none;color:var(--bone);text-align:left;cursor:pointer;
+  font-family:var(--serif);font-size:1.2rem;font-weight:400;padding:24px 4px;
+}
+.faq-q:focus-visible{outline:2px solid var(--bone);outline-offset:2px}
+.faq-q .ind{font-family:var(--mono);font-size:14px;color:var(--bone-faint);transition:transform .25s ease}
+.faq-item.open .faq-q .ind{transform:rotate(45deg)}
+.faq-a{
+  display:grid;grid-template-rows:0fr;transition:grid-template-rows .3s ease;
+}
+.faq-item.open .faq-a{grid-template-rows:1fr}
+.faq-a>div{overflow:hidden}
+.faq-a p{padding:0 4px 26px;color:var(--bone-dim);max-width:66ch}
+
+/* ---------- booking ---------- */
+.book-grid{display:grid;grid-template-columns:1fr 1.2fr;gap:64px}
+@media(max-width:820px){.book-grid{grid-template-columns:1fr;gap:36px}}
+form{display:grid;gap:18px}
+.field label{
+  display:block;font-family:var(--mono);font-size:10px;letter-spacing:.2em;
+  text-transform:uppercase;color:var(--bone-faint);margin-bottom:8px;
+}
+.field input,.field select,.field textarea{
+  width:100%;background:var(--carbon-2);border:1px solid var(--line);border-radius:2px;
+  color:var(--bone);font-family:var(--serif);font-size:1rem;padding:13px 14px;
+}
+.field textarea{min-height:110px;resize:vertical}
+.field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--bone-dim)}
+.form-error{
+  font-family:var(--mono);font-size:12px;letter-spacing:.04em;color:var(--beacon);
+  border:1px solid rgba(255,90,31,.4);border-radius:2px;padding:12px 14px;
+}
+#form-success{
+  border:1px solid rgba(65,255,156,.35);border-radius:3px;padding:30px;
+  font-family:var(--mono);font-size:13px;line-height:2;letter-spacing:.04em;
+}
+#form-success .ok-line{color:var(--phosphor);letter-spacing:.18em;text-transform:uppercase}
+[hidden]{display:none !important}
+
+/* ---------- footer ---------- */
+footer{padding:70px 0 46px}
+.foot-grid{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;align-items:flex-end}
+.mission{font-family:var(--serif);font-style:italic;font-size:1.25rem;color:var(--bone-dim);max-width:34ch}
+.foot-links{display:flex;gap:24px;list-style:none;flex-wrap:wrap}
+.foot-links a{
+  font-family:var(--mono);font-size:10px;letter-spacing:.18em;text-transform:uppercase;
+  color:var(--bone-faint);text-decoration:none;
+}
+.foot-links a:hover{color:var(--bone)}
+.foot-base{
+  margin-top:40px;padding-top:22px;border-top:1px solid var(--line);
+  font-family:var(--mono);font-size:10px;letter-spacing:.16em;text-transform:uppercase;
+  color:var(--bone-faint);display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
+}
+
+/* ---------- grain + reveals ---------- */
+#grain{
+  position:fixed;inset:-60px;pointer-events:none;z-index:60;opacity:.05;mix-blend-mode:soft-light;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='g'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='240' height='240' filter='url(%23g)' opacity='0.7'/%3E%3C/svg%3E");
+  animation:grain 0.5s steps(2) infinite;
+}
+@keyframes grain{0%{transform:translate(0,0)}50%{transform:translate(-14px,9px)}100%{transform:translate(11px,-7px)}}
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}
+.reveal.in{opacity:1;transform:none}
+
+@media (prefers-reduced-motion: reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none !important;transition:none !important}
+  .hero canvas{display:none}
+  #grain{animation:none}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header>
+  <nav class="nav wrap" id="nav" aria-label="Main">
+    <a class="wordmark" href="#top">
+      <strong>GOLDEN HOUR</strong>
+      <span>AERIAL CINEMA CO.</span>
+    </a>
+    <button id="menu-btn" aria-expanded="false" aria-controls="nav-links">Menu</button>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="#artists">Artists</a></li>
+      <li><a href="#fleet">Aircraft</a></li>
+      <li><a href="#work">Work</a></li>
+      <li><a href="#pricing">Pricing</a></li>
+      <li><a href="#faq">FAQ</a></li>
+      <li><a class="btn" href="#book">Book a flight</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="main">
+
+<!-- ================= HERO ================= -->
+<section class="hero" id="top">
+  <canvas id="sky-canvas" aria-hidden="true"></canvas>
+  <canvas id="trail-canvas" aria-hidden="true"></canvas>
+  <div class="hero-fade" aria-hidden="true"></div>
+  <div class="hero-inner wrap">
+    <p class="live-pill"><span class="live-dot" aria-hidden="true"></span>Live: <span id="crew-count">4</span> crews airborne right now</p>
+    <p class="kicker">Aerial cinema for artists</p>
+    <h1>Chase the <em>light.</em></h1>
+    <p class="lede">Cinema grade aircraft, licensed pilots, and color managed delivery for photographers and filmmakers. You imagine the frame. We put it in the air.</p>
+    <div class="hero-ctas">
+      <a class="btn" href="#book">Book a flight</a>
+      <a class="btn btn-ghost" href="#fleet">Meet the aircraft</a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= PILOT BRIEF ================= -->
+<div class="brief" role="note" aria-label="Tonight's flight brief">
+  <div class="wrap brief-row">
+    <span><span class="label">Next golden hour</span>&nbsp; <span class="live" id="gh-countdown">T-00:00:00</span></span>
+    <span><span class="label">Window</span>&nbsp; 19:58 to 20:31</span>
+    <span><span class="label">Wind</span>&nbsp; 4 m/s</span>
+    <span><span class="label">Ceiling</span>&nbsp; Clear</span>
+    <span><span class="label">Status</span>&nbsp; <span class="live">Go for launch</span></span>
+  </div>
+</div>
+
+<!-- ================= STATS ================= -->
+<section class="section" aria-label="Track record">
+  <div class="wrap">
+    <div class="stats reveal">
+      <div class="stat"><b>2,400+</b><span>Flights flown</span></div>
+      <div class="stat"><b>38</b><span>Cities and counting</span></div>
+      <div class="stat"><b>191 hrs</b><span>Of golden hour banked</span></div>
+      <div class="stat"><b>0</b><span>Sunsets missed</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= ARTISTS ================= -->
+<section class="section" id="artists">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <p class="kicker">Who we fly for</p>
+      <h2>Built for the people <em>behind the lens.</em></h2>
+      <p class="lede">We are camera people first and pilots second. Every flight is planned like a shot list, not a sortie.</p>
+    </div>
+    <div class="cards">
+      <article class="card reveal">
+        <p class="kicker">Photographers</p>
+        <h3>A 400 foot tripod</h3>
+        <p>Hold a composition rock steady at altitude. Tack sharp stills from angles the ground will never give you, timed to the exact minute the light peaks.</p>
+      </article>
+      <article class="card reveal">
+        <p class="kicker">Filmmakers</p>
+        <h3>Moves, not clips</h3>
+        <p>Push ins, reveals, orbits, and one takes that cut straight into your edit, flown by pilots who speak director and read storyboards for fun.</p>
+      </article>
+      <article class="card reveal">
+        <p class="kicker">Studios and agencies</p>
+        <h3>One look, every city</h3>
+        <p>Repeatable frames across a whole campaign. Fleet days, multi camera arrays, and sky shows with a single point of contact from bid to delivery.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FLEET ================= -->
+<section class="section" id="fleet">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <p class="kicker">The fleet</p>
+      <h2>Three aircraft. <em>Every shot.</em></h2>
+      <p class="lede">Purpose built platforms for stills, motion, and formation work. Maintained to airline standards, flown with gallery standards.</p>
+    </div>
+
+    <article class="aircraft reveal">
+      <div>
+        <p class="kicker">Flagship cinema lifter</p>
+        <h3>HALO ONE</h3>
+        <p>Our full frame workhorse. Big sensor, long legs, and a gimbal so smooth your footage looks like it was shot from a wire that does not exist.</p>
+        <table class="specs">
+          <tbody>
+            <tr><td>Camera</td><td>Full frame 8K, ProRes RAW</td></tr>
+            <tr><td>Stabilization</td><td>3 axis gimbal, 0.005 degree hold</td></tr>
+            <tr><td>Flight time</td><td>46 minutes</td></tr>
+            <tr><td>Wind rating</td><td>12 m/s sustained</td></tr>
+            <tr><td>Payload</td><td>2.1 kg lens budget</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="aircraft-art">
+        <svg id="halo-svg" viewBox="0 0 320 260" width="320" height="260" role="img" aria-label="Line illustration of the HALO ONE cinema drone">
+          <g fill="none" stroke="#F4EFE6" stroke-width="1.6" stroke-linecap="round">
+            <!-- arms -->
+            <line x1="160" y1="118" x2="76"  y2="58"/>
+            <line x1="160" y1="118" x2="244" y2="58"/>
+            <line x1="160" y1="118" x2="76"  y2="178"/>
+            <line x1="160" y1="118" x2="244" y2="178"/>
+            <!-- props -->
+            <g class="prop"><circle cx="76"  cy="58"  r="30" stroke-dasharray="5 7" opacity=".8"/></g>
+            <g class="prop"><circle cx="244" cy="58"  r="30" stroke-dasharray="5 7" opacity=".8"/></g>
+            <g class="prop"><circle cx="76"  cy="178" r="30" stroke-dasharray="5 7" opacity=".8"/></g>
+            <g class="prop"><circle cx="244" cy="178" r="30" stroke-dasharray="5 7" opacity=".8"/></g>
+            <circle cx="76"  cy="58"  r="4.5" fill="#F4EFE6"/>
+            <circle cx="244" cy="58"  r="4.5" fill="#F4EFE6"/>
+            <circle cx="76"  cy="178" r="4.5" fill="#F4EFE6"/>
+            <circle cx="244" cy="178" r="4.5" fill="#F4EFE6"/>
+            <!-- body -->
+            <rect x="128" y="98" width="64" height="40" rx="10"/>
+            <line x1="140" y1="98" x2="140" y2="138" opacity=".4"/>
+            <line x1="180" y1="98" x2="180" y2="138" opacity=".4"/>
+            <!-- gimbal + lens -->
+            <line x1="160" y1="138" x2="160" y2="156"/>
+            <circle cx="160" cy="176" r="20"/>
+            <circle cx="160" cy="176" r="9"/>
+          </g>
+          <circle cx="160" cy="176" r="3.5" fill="#FFB25E"/>
+          <text x="160" y="238" text-anchor="middle" fill="#F4EFE6" opacity=".45" font-family="JetBrains Mono, monospace" font-size="10" letter-spacing="3">HALO ONE / CINEMA LIFTER</text>
+        </svg>
+      </div>
+    </article>
+
+    <article class="aircraft reveal">
+      <div class="aircraft-art alt">
+        <svg viewBox="0 0 320 200" width="320" height="200" role="img" aria-label="Line illustration of the SPARROW FPV drone">
+          <g fill="none" stroke="#F4EFE6" stroke-width="1.6" stroke-linecap="round">
+            <g class="prop"><circle cx="96"  cy="70"  r="22" stroke-dasharray="4 6" opacity=".8"/></g>
+            <g class="prop"><circle cx="224" cy="70"  r="22" stroke-dasharray="4 6" opacity=".8"/></g>
+            <g class="prop"><circle cx="96"  cy="140" r="22" stroke-dasharray="4 6" opacity=".8"/></g>
+            <g class="prop"><circle cx="224" cy="140" r="22" stroke-dasharray="4 6" opacity=".8"/></g>
+            <circle cx="96"  cy="70"  r="26" opacity=".35"/>
+            <circle cx="224" cy="70"  r="26" opacity=".35"/>
+            <circle cx="96"  cy="140" r="26" opacity=".35"/>
+            <circle cx="224" cy="140" r="26" opacity=".35"/>
+            <rect x="136" y="86" width="48" height="38" rx="8"/>
+            <line x1="136" y1="96" x2="110" y2="80"/>
+            <line x1="184" y1="96" x2="210" y2="80"/>
+            <line x1="136" y1="116" x2="110" y2="130"/>
+            <line x1="184" y1="116" x2="210" y2="130"/>
+            <circle cx="160" cy="100" r="7"/>
+          </g>
+          <circle cx="160" cy="100" r="2.5" fill="#FFB25E"/>
+          <text x="160" y="186" text-anchor="middle" fill="#F4EFE6" opacity=".45" font-family="JetBrains Mono, monospace" font-size="10" letter-spacing="3">SPARROW / FPV</text>
+        </svg>
+      </div>
+      <div>
+        <p class="kicker">Nimble FPV cinewhoop</p>
+        <h3>SPARROW</h3>
+        <p>Ducted, quiet, and safe around people. SPARROW threads doorways, chases talent, and turns a location into a single continuous sentence.</p>
+        <table class="specs">
+          <tbody>
+            <tr><td>Camera</td><td>4K 120 fps, 10 bit</td></tr>
+            <tr><td>Signature move</td><td>Interior one takes</td></tr>
+            <tr><td>Props</td><td>Fully ducted, set safe</td></tr>
+            <tr><td>Noise</td><td>Conversation quiet at 5 m</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </article>
+
+    <article class="aircraft reveal">
+      <div>
+        <p class="kicker">Formation and sky shows</p>
+        <h3>CHORUS</h3>
+        <p>From 10 to 200 synchronized aircraft. Draw a constellation over an opening night, or park a multi camera array around a single impossible moment.</p>
+        <table class="specs">
+          <tbody>
+            <tr><td>Fleet size</td><td>10 to 200 aircraft</td></tr>
+            <tr><td>Position hold</td><td>10 cm RTK accuracy</td></tr>
+            <tr><td>Choreography</td><td>Designed in house</td></tr>
+            <tr><td>Show control</td><td>One operator, full fleet</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="aircraft-art">
+        <svg viewBox="0 0 320 200" width="320" height="200" role="img" aria-label="Illustration of a formation of drones forming an arc">
+          <g fill="#F4EFE6">
+            <circle cx="40"  cy="150" r="3"/><circle cx="70"  cy="120" r="3"/>
+            <circle cx="102" cy="96"  r="3"/><circle cx="136" cy="78"  r="3"/>
+            <circle cx="172" cy="70"  r="3"/><circle cx="208" cy="74"  r="3"/>
+            <circle cx="242" cy="88"  r="3"/><circle cx="272" cy="112" r="3"/>
+            <circle cx="120" cy="130" r="2" opacity=".55"/><circle cx="160" cy="118" r="2" opacity=".55"/>
+            <circle cx="200" cy="122" r="2" opacity=".55"/><circle cx="238" cy="140" r="2" opacity=".55"/>
+          </g>
+          <path d="M40 150 C 100 60, 220 40, 272 112" fill="none" stroke="#F4EFE6" stroke-width="1" stroke-dasharray="2 6" opacity=".4"/>
+          <text x="160" y="186" text-anchor="middle" fill="#F4EFE6" opacity=".45" font-family="JetBrains Mono, monospace" font-size="10" letter-spacing="3">CHORUS / FLEET</text>
+        </svg>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- ================= WORK ================= -->
+<section class="section" id="work">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <p class="kicker">Recent frames</p>
+      <h2>Straight from the <em>card.</em></h2>
+      <p class="lede">A few favorites from the last month of flying. Hover a frame for the shot data, because we know you were going to ask.</p>
+    </div>
+    <div class="frames">
+      <figure class="frame f1 reveal" tabindex="0">
+        <figcaption class="frame-title">Dusk Ridge</figcaption>
+        <div class="frame-meta" data-meta>HALO ONE &middot; 24mm &middot; f2.8 &middot; 1/50 &middot; ISO 320</div>
+      </figure>
+      <figure class="frame f2 reveal" tabindex="0">
+        <figcaption class="frame-title">Harbor Nocturne</figcaption>
+        <div class="frame-meta" data-meta>HALO ONE &middot; 35mm &middot; f2.0 &middot; 1/25 &middot; ISO 1600</div>
+      </figure>
+      <figure class="frame f3 reveal" tabindex="0">
+        <figcaption class="frame-title">Wheatfield Noon</figcaption>
+        <div class="frame-meta" data-meta>HALO ONE &middot; 50mm &middot; f4.0 &middot; 1/200 &middot; ISO 100</div>
+      </figure>
+      <figure class="frame f4 reveal" tabindex="0">
+        <figcaption class="frame-title">Storm Break</figcaption>
+        <div class="frame-meta" data-meta>SPARROW &middot; 18mm &middot; f2.8 &middot; 1/120 &middot; ISO 400</div>
+      </figure>
+      <figure class="frame f5 reveal" tabindex="0">
+        <figcaption class="frame-title">Neon Delta</figcaption>
+        <div class="frame-meta" data-meta>SPARROW &middot; 18mm &middot; f1.8 &middot; 1/60 &middot; ISO 800</div>
+      </figure>
+      <figure class="frame f6 reveal" tabindex="0">
+        <figcaption class="frame-title">Salt Flats Dawn</figcaption>
+        <div class="frame-meta" data-meta>HALO ONE &middot; 24mm &middot; f5.6 &middot; 1/160 &middot; ISO 100</div>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- ================= PROCESS ================= -->
+<section class="section" id="process">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <p class="kicker">How it works</p>
+      <h2>From moodboard to <em>master files.</em></h2>
+    </div>
+    <div class="steps">
+      <div class="step reveal">
+        <h3>Tell us the shot</h3>
+        <p>Send boards, pins, references, or a voice memo at 2 am. We turn it into a flight plan and a shot list you sign off on.</p>
+      </div>
+      <div class="step reveal">
+        <h3>We plan and fly</h3>
+        <p>Permits, insurance, airspace, weather calls. Licensed pilots fly your list while you watch a live monitor and call the frame.</p>
+      </div>
+      <div class="step reveal">
+        <h3>You get the frames</h3>
+        <p>Color managed masters within 48 hours. Stills as RAW plus edits, film as graded ProRes with web cuts. You own every pixel.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= PRICING ================= -->
+<section class="section" id="pricing">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <p class="kicker">Pricing</p>
+      <h2>Simple rates. <em>No surprises.</em></h2>
+      <p class="lede">Every booking includes permits, insurance, and our weather guarantee: if the sky does not show up, we rebook for free.</p>
+    </div>
+    <div class="tiers">
+      <div class="tier reveal">
+        <span class="tier-tag">For one perfect evening</span>
+        <h3>Golden Hour Session</h3>
+        <p class="price">$790 <small>per session</small></p>
+        <ul>
+          <li>90 minutes at sunrise or sunset</li>
+          <li>One location, HALO ONE plus pilot</li>
+          <li>25 edited stills or 60s of graded film</li>
+          <li>Delivery within 48 hours</li>
+        </ul>
+        <a class="btn" href="#book" data-plan="golden-session">Book this session</a>
+      </div>
+      <div class="tier featured reveal">
+        <span class="tier-tag">Most booked</span>
+        <h3>Production Day</h3>
+        <p class="price">$2,900 <small>per day</small></p>
+        <ul>
+          <li>Eight hours, pilot plus camera operator</li>
+          <li>HALO ONE and SPARROW on site</li>
+          <li>Up to 12 setups, live monitor</li>
+          <li>Raw plus graded, previews next morning</li>
+        </ul>
+        <a class="btn" href="#book" data-plan="production-day">Book a day</a>
+      </div>
+      <div class="tier reveal">
+        <span class="tier-tag">Formation work</span>
+        <h3>Fleet and Sky Shows</h3>
+        <p class="price">$12,000 <small>from, per show</small></p>
+        <ul>
+          <li>10 to 200 synchronized aircraft</li>
+          <li>Choreography, permits, site survey</li>
+          <li>Show control and live operations</li>
+          <li>Multi camera array option</li>
+        </ul>
+        <a class="btn" href="#book" data-plan="fleet-show">Plan a show</a>
+      </div>
+    </div>
+    <p class="pricing-note">Founding rates, locked for 12 months from your first booking. Travel billed at cost. Machine readable pricing lives at <a href="pricing.json" style="color:inherit">pricing.json</a>.</p>
+  </div>
+</section>
+
+<!-- ================= FAQ ================= -->
+<section class="section" id="faq">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <p class="kicker">Questions</p>
+      <h2>Asked and <em>answered.</em></h2>
+    </div>
+    <div id="faq-list">
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">Are you licensed and insured?<span class="ind" aria-hidden="true">+</span></button>
+        <div class="faq-a"><div><p>Yes. Every pilot holds a current Part 107 certificate, every flight carries $5M in liability coverage, and we secure airspace authorizations and location permits for each shoot before wheels up.</p></div></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">What happens if the weather turns?<span class="ind" aria-hidden="true">+</span></button>
+        <div class="faq-a"><div><p>We rebook for free, as many times as it takes. We would rather wait a day than hand you a gray sky. Zero missed sunsets is a promise we keep by being patient.</p></div></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">Who owns the footage?<span class="ind" aria-hidden="true">+</span></button>
+        <div class="faq-a"><div><p>You do. Full rights transfer to you on delivery. We never publish or share your frames without written permission, including on our own site.</p></div></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">What do you deliver?<span class="ind" aria-hidden="true">+</span></button>
+        <div class="faq-a"><div><p>Stills arrive as RAW plus edited TIFF and JPEG. Film arrives as ProRes RAW or 4444 masters with a grade matched to your reference, plus web ready cuts. Everything is color managed end to end.</p></div></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">Do you travel?<span class="ind" aria-hidden="true">+</span></button>
+        <div class="faq-a"><div><p>Anywhere with legal airspace. Travel is billed at cost with no markup. We have flown in 38 cities so far and we are always happy to add another pin to the map.</p></div></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">Can you match a storyboard or a reference?<span class="ind" aria-hidden="true">+</span></button>
+        <div class="faq-a"><div><p>Yes please. Send boards, pins, paintings, or film stills. We pre visualize every flight path against your reference before the aircraft leaves its case.</p></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= BOOK ================= -->
+<section class="section" id="book">
+  <div class="wrap book-grid">
+    <div class="reveal">
+      <p class="kicker">Book a flight</p>
+      <h2>Put something beautiful <em>in the air.</em></h2>
+      <p class="lede" style="margin-top:16px">Tell us what you are dreaming about. We reply within one business day with a plan, a date, and a weather window.</p>
+      <p class="mono" style="margin-top:26px;font-size:12px;color:var(--bone-faint);letter-spacing:.1em">PREFER EMAIL? &nbsp;FLY@GOLDENHOUR.STUDIO</p>
+    </div>
+    <div class="reveal">
+      <form id="flight-form" novalidate>
+        <div class="field">
+          <label for="f-name">Your name</label>
+          <input id="f-name" name="name" type="text" autocomplete="name" placeholder="Ansel Adams">
+        </div>
+        <div class="field">
+          <label for="f-email">Email</label>
+          <input id="f-email" name="email" type="email" autocomplete="email" placeholder="you@studio.com">
+        </div>
+        <div class="field">
+          <label for="f-type">What are we flying?</label>
+          <select id="f-type" name="type">
+            <option value="">Choose a package</option>
+            <option value="golden-session">Golden Hour Session, $790</option>
+            <option value="production-day">Production Day, $2,900</option>
+            <option value="fleet-show">Fleet or Sky Show, from $12,000</option>
+            <option value="other">Something else entirely</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="f-date">Target date, if you have one</label>
+          <input id="f-date" name="date" type="date">
+        </div>
+        <div class="field">
+          <label for="f-notes">The shot in your head</label>
+          <textarea id="f-notes" name="notes" placeholder="A slow reveal over the ridge at last light, ending on the cabin..."></textarea>
+        </div>
+        <p class="form-error" id="form-error" role="alert" hidden></p>
+        <button class="btn" type="submit">Request this flight</button>
+      </form>
+      <div id="form-success" hidden>
+        <p class="ok-line">Flight request logged</p>
+        <p>Request ID: <span id="req-id">GH-0000</span></p>
+        <p>We will reply within one business day with a plan and a weather window. Go scout something beautiful in the meantime.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <p class="mission">Time is finite. Spend it making beautiful things.</p>
+      <ul class="foot-links">
+        <li><a href="#fleet">Aircraft</a></li>
+        <li><a href="#pricing">Pricing</a></li>
+        <li><a href="#book">Book</a></li>
+        <li><a href="llms.txt">llms.txt</a></li>
+        <li><a href="pricing.json">pricing.json</a></li>
+      </ul>
+    </div>
+    <div class="foot-base">
+      <span>&copy; <span id="year">2026</span> Golden Hour Aerial Cinema Co.</span>
+      <span>Licensed pilots. Insured flights. Open skies.</span>
+    </div>
+  </div>
+</footer>
+
+<div id="grain" aria-hidden="true"></div>
+
+<script>
+(function () {
+  'use strict';
+
+  var doc = document;
+  var reduceMotion = false;
+  try {
+    reduceMotion = typeof window.matchMedia === 'function' &&
+      window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  } catch (e) { reduceMotion = false; }
+
+  /* ---------- footer year ---------- */
+  var yearEl = doc.getElementById('year');
+  if (yearEl) yearEl.textContent = String(new Date().getFullYear());
+
+  /* ---------- mobile menu ---------- */
+  var nav = doc.getElementById('nav');
+  var menuBtn = doc.getElementById('menu-btn');
+  if (nav && menuBtn) {
+    menuBtn.addEventListener('click', function () {
+      var open = nav.classList.toggle('open');
+      menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+    nav.addEventListener('click', function (e) {
+      var t = e.target;
+      if (t && t.tagName === 'A' && nav.classList.contains('open')) {
+        nav.classList.remove('open');
+        menuBtn.setAttribute('aria-expanded', 'false');
+      }
+    });
+  }
+
+  /* ---------- countdown to the next golden hour (20:00 local) ---------- */
+  var cdEl = doc.getElementById('gh-countdown');
+  function pad(n) { return (n < 10 ? '0' : '') + n; }
+  function tickCountdown() {
+    if (!cdEl) return;
+    var now = new Date();
+    var target = new Date(now.getFullYear(), now.getMonth(), now.getDate(), 20, 0, 0);
+    if (target <= now) target.setDate(target.getDate() + 1);
+    var diff = Math.max(0, Math.floor((target - now) / 1000));
+    var h = Math.floor(diff / 3600);
+    var m = Math.floor((diff % 3600) / 60);
+    var s = diff % 60;
+    cdEl.textContent = 'T-' + pad(h) + ':' + pad(m) + ':' + pad(s);
+  }
+  if (cdEl) {
+    tickCountdown();
+    setInterval(tickCountdown, 1000);
+  }
+
+  /* ---------- gentle live crew counter ---------- */
+  var crewEl = doc.getElementById('crew-count');
+  if (crewEl) {
+    setInterval(function () {
+      var n = parseInt(crewEl.textContent, 10) || 4;
+      var step = Math.random() < 0.5 ? -1 : 1;
+      n = Math.min(6, Math.max(2, n + step));
+      crewEl.textContent = String(n);
+    }, 45000);
+  }
+
+  /* ---------- scroll reveals ---------- */
+  var revealEls = doc.querySelectorAll('.reveal');
+  if (!reduceMotion && typeof window.IntersectionObserver === 'function') {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        if (en.isIntersecting) {
+          en.target.classList.add('in');
+          io.unobserve(en.target);
+        }
+      });
+    }, { threshold: 0.12 });
+    revealEls.forEach(function (el) { io.observe(el); });
+  } else {
+    revealEls.forEach(function (el) { el.classList.add('in'); });
+  }
+
+  /* ---------- FAQ accordion ---------- */
+  var faqList = doc.getElementById('faq-list');
+  if (faqList) {
+    faqList.addEventListener('click', function (e) {
+      var btn = e.target && e.target.closest ? e.target.closest('.faq-q') : null;
+      if (!btn) return;
+      var item = btn.parentElement;
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  }
+
+  /* ---------- pricing CTAs preselect the package ---------- */
+  var typeSelect = doc.getElementById('f-type');
+  var planBtns = doc.querySelectorAll('[data-plan]');
+  planBtns.forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      if (typeSelect) typeSelect.value = btn.getAttribute('data-plan') || '';
+    });
+  });
+
+  /* ---------- flight request form ---------- */
+  var form = doc.getElementById('flight-form');
+  var errEl = doc.getElementById('form-error');
+  var okEl = doc.getElementById('form-success');
+  var reqIdEl = doc.getElementById('req-id');
+  var emailRe = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+  if (form && errEl && okEl) {
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var name = doc.getElementById('f-name');
+      var email = doc.getElementById('f-email');
+      var problems = [];
+      if (!name || !name.value.trim()) problems.push('Add your name so we know who is calling the frame.');
+      if (!email || !emailRe.test(email.value.trim())) problems.push('Add a valid email so we can reply with a plan.');
+      if (!typeSelect || !typeSelect.value) problems.push('Choose a package, or pick Something else entirely.');
+      if (problems.length) {
+        errEl.textContent = problems.join(' ');
+        errEl.hidden = false;
+        return;
+      }
+      errEl.hidden = true;
+      if (reqIdEl) {
+        var id = String(Date.now() % 10000);
+        while (id.length < 4) id = '0' + id;
+        reqIdEl.textContent = 'GH-' + id;
+      }
+      form.hidden = true;
+      okEl.hidden = false;
+    });
+    form.addEventListener('input', function () {
+      if (!errEl.hidden) errEl.hidden = true;
+    });
+  }
+
+  /* =========================================================
+     HERO: two-layer long exposure
+     sky-canvas: dusk gradient, sun glow, stars, ridge line
+     trail-canvas: drones painting persistent light trails
+     ========================================================= */
+  var skyCanvas = doc.getElementById('sky-canvas');
+  var trailCanvas = doc.getElementById('trail-canvas');
+  var skyCtx = skyCanvas && skyCanvas.getContext ? skyCanvas.getContext('2d') : null;
+  var trailCtx = trailCanvas && trailCanvas.getContext ? trailCanvas.getContext('2d') : null;
+
+  if (!reduceMotion && skyCtx && trailCtx) {
+    var W = 0, H = 0, DPR = 1;
+    var stars = [];
+    var ridge = [];
+    var drones = [];
+    var pointer = { x: -9999, y: -9999 };
+    var rafId = null;
+    var lastT = 0;
+    var running = true;
+
+    var TRAIL_COLORS = ['#FFB25E', '#FF8A4C', '#FFD9A0', '#F4EFE6', '#9AD7FF'];
+
+    function sizeCanvases() {
+      var host = skyCanvas.parentElement;
+      W = host ? host.clientWidth : window.innerWidth;
+      H = host ? host.clientHeight : window.innerHeight;
+      DPR = Math.min(2, window.devicePixelRatio || 1);
+      [skyCanvas, trailCanvas].forEach(function (c) {
+        c.width = Math.max(1, Math.floor(W * DPR));
+        c.height = Math.max(1, Math.floor(H * DPR));
+      });
+      skyCtx.setTransform(DPR, 0, 0, DPR, 0, 0);
+      trailCtx.setTransform(DPR, 0, 0, DPR, 0, 0);
+      buildScene();
+    }
+
+    function buildScene() {
+      stars = [];
+      var count = Math.floor((W * H) / 9000);
+      for (var i = 0; i < count; i++) {
+        stars.push({
+          x: Math.random() * W,
+          y: Math.random() * H * 0.55,
+          r: Math.random() * 1.1 + 0.3,
+          tw: Math.random() * 6.28,
+          sp: Math.random() * 1.2 + 0.4
+        });
+      }
+      ridge = [];
+      var seed = Math.random() * 100;
+      for (var px = 0; px <= W + 20; px += 14) {
+        var y = H * 0.9
+          + Math.sin(px * 0.004 + seed) * H * 0.035
+          + Math.sin(px * 0.017 + seed * 2) * H * 0.012;
+        ridge.push({ x: px, y: y });
+      }
+      if (drones.length === 0) {
+        var n = W < 700 ? 4 : 6;
+        for (var d = 0; d < n; d++) {
+          drones.push({
+            t: Math.random(),
+            speed: 0.045 + Math.random() * 0.045,
+            baseY: 0.2 + Math.random() * 0.42,
+            a1: 0.03 + Math.random() * 0.05,
+            a2: 0.01 + Math.random() * 0.02,
+            f1: 2 + Math.random() * 3,
+            f2: 6 + Math.random() * 5,
+            p1: Math.random() * 6.28,
+            p2: Math.random() * 6.28,
+            color: TRAIL_COLORS[d % TRAIL_COLORS.length],
+            px: null,
+            py: null,
+            seed: Math.random() * 10
+          });
+        }
+      }
+    }
+
+    function dronePos(d) {
+      var frac = d.t - Math.floor(d.t);
+      var x = -0.12 * W + frac * 1.24 * W;
+      var y = d.baseY * H
+        + Math.sin(d.t * d.f1 + d.p1) * d.a1 * H
+        + Math.sin(d.t * d.f2 + d.p2) * d.a2 * H;
+      var dx = x - pointer.x;
+      var dy = y - pointer.y;
+      var dist = Math.sqrt(dx * dx + dy * dy);
+      if (dist < 170 && dist > 0.001) {
+        var push = (1 - dist / 170) * 42;
+        y += (dy / dist) * push;
+      }
+      return { x: x, y: y };
+    }
+
+    function drawSky(now) {
+      var g = skyCtx.createLinearGradient(0, 0, 0, H);
+      g.addColorStop(0, '#0B0E1A');
+      g.addColorStop(0.42, '#161327');
+      g.addColorStop(0.68, '#3B2336');
+      g.addColorStop(0.88, '#7A3B2E');
+      g.addColorStop(1, '#C96A2E');
+      skyCtx.fillStyle = g;
+      skyCtx.fillRect(0, 0, W, H);
+
+      var sx = W * 0.72, sy = H * 0.87;
+      var glow = skyCtx.createRadialGradient(sx, sy, 0, sx, sy, Math.max(W, H) * 0.45);
+      glow.addColorStop(0, 'rgba(255,178,94,0.55)');
+      glow.addColorStop(0.4, 'rgba(255,138,76,0.18)');
+      glow.addColorStop(1, 'rgba(255,138,76,0)');
+      skyCtx.fillStyle = glow;
+      skyCtx.fillRect(0, 0, W, H);
+
+      skyCtx.beginPath();
+      skyCtx.arc(sx, sy, 15, 0, 6.2832);
+      skyCtx.fillStyle = '#FFC98A';
+      skyCtx.fill();
+
+      for (var i = 0; i < stars.length; i++) {
+        var s = stars[i];
+        var a = 0.25 + 0.55 * Math.abs(Math.sin(now * 0.001 * s.sp + s.tw));
+        var fade = Math.min(1, Math.max(0, (H * 0.55 - s.y) / (H * 0.35) + 0.25));
+        skyCtx.globalAlpha = a * fade;
+        skyCtx.fillStyle = '#F4EFE6';
+        skyCtx.fillRect(s.x, s.y, s.r, s.r);
+      }
+      skyCtx.globalAlpha = 1;
+
+      skyCtx.beginPath();
+      skyCtx.moveTo(-10, H + 10);
+      for (var r = 0; r < ridge.length; r++) skyCtx.lineTo(ridge[r].x, ridge[r].y);
+      skyCtx.lineTo(W + 10, H + 10);
+      skyCtx.closePath();
+      skyCtx.fillStyle = '#060608';
+      skyCtx.fill();
+    }
+
+    function drawTrails(dt, now) {
+      trailCtx.globalCompositeOperation = 'destination-out';
+      trailCtx.fillStyle = 'rgba(0,0,0,0.05)';
+      trailCtx.fillRect(0, 0, W, H);
+      trailCtx.globalCompositeOperation = 'lighter';
+
+      for (var i = 0; i < drones.length; i++) {
+        var d = drones[i];
+        d.t += d.speed * dt;
+        var pos = dronePos(d);
+        var jumped = d.px === null || Math.abs(pos.x - d.px) > W * 0.5;
+        if (!jumped) {
+          trailCtx.strokeStyle = d.color;
+          trailCtx.lineCap = 'round';
+          trailCtx.globalAlpha = 0.10;
+          trailCtx.lineWidth = 6;
+          trailCtx.beginPath();
+          trailCtx.moveTo(d.px, d.py);
+          trailCtx.lineTo(pos.x, pos.y);
+          trailCtx.stroke();
+          trailCtx.globalAlpha = 0.9;
+          trailCtx.lineWidth = 1.4;
+          trailCtx.beginPath();
+          trailCtx.moveTo(d.px, d.py);
+          trailCtx.lineTo(pos.x, pos.y);
+          trailCtx.stroke();
+        }
+        d.px = pos.x;
+        d.py = pos.y;
+
+        trailCtx.globalAlpha = 1;
+        trailCtx.fillStyle = '#F4EFE6';
+        trailCtx.beginPath();
+        trailCtx.arc(pos.x, pos.y, 1.7, 0, 6.2832);
+        trailCtx.fill();
+        if (Math.floor(now / 400 + d.seed) % 7 === 0) {
+          trailCtx.globalAlpha = 0.4;
+          trailCtx.strokeStyle = '#F4EFE6';
+          trailCtx.lineWidth = 1;
+          trailCtx.beginPath();
+          trailCtx.arc(pos.x, pos.y, 4.5, 0, 6.2832);
+          trailCtx.stroke();
+          trailCtx.globalAlpha = 1;
+        }
+      }
+      trailCtx.globalCompositeOperation = 'source-over';
+    }
+
+    function frame(now) {
+      if (!running) return;
+      var dt = lastT ? Math.min(0.05, (now - lastT) / 1000) : 0.016;
+      lastT = now;
+      drawSky(now);
+      drawTrails(dt, now);
+      rafId = window.requestAnimationFrame(frame);
+    }
+
+    var hero = skyCanvas.parentElement;
+    if (hero) {
+      hero.addEventListener('pointermove', function (e) {
+        var rect = hero.getBoundingClientRect();
+        pointer.x = e.clientX - rect.left;
+        pointer.y = e.clientY - rect.top;
+      });
+      hero.addEventListener('pointerleave', function () {
+        pointer.x = -9999; pointer.y = -9999;
+      });
+    }
+
+    doc.addEventListener('visibilitychange', function () {
+      if (doc.hidden) {
+        running = false;
+        if (rafId) window.cancelAnimationFrame(rafId);
+      } else {
+        running = true;
+        lastT = 0;
+        rafId = window.requestAnimationFrame(frame);
+      }
+    });
+
+    var resizeTimer = null;
+    window.addEventListener('resize', function () {
+      if (resizeTimer) clearTimeout(resizeTimer);
+      resizeTimer = setTimeout(sizeCanvases, 150);
+    });
+
+    sizeCanvases();
+    rafId = window.requestAnimationFrame(frame);
+  }
+})();
+</script>
+</body>
+</html>
